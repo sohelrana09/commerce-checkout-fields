@@ -11,7 +11,7 @@
 
 **Your own fields at checkout, saved on the order: an Adobe Commerce App Builder app.**
 
-Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Foundations (CCAR-F).
+Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Professional (CCAR-P) and Foundations (CCAR-F).
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Field format](docs/fields.md) · [Storefront guide](storefront/README.md) · [Contributing](CONTRIBUTING.md)
 
